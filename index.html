@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>José Artur - Identificação</title>
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .pb-safe { padding-bottom: env(safe-area-inset-bottom, 1rem); }
+        .animate-fade-in { animation: fadeIn 0.4s ease-out forwards; }
+        .animate-pulse-slow { animation: pulseSlow 2.5s infinite; }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes pulseSlow {
+            0%, 100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(220, 38, 38, 0.4); }
+            50% { transform: scale(1.02); box-shadow: 0 0 0 6px rgba(220, 38, 38, 0); }
+        }
+        /* Ocultar conteúdo das abas por padrão */
+        .tab-content { display: none; }
+        .tab-content.active { display: flex; }
+    </style>
+</head>
+<body class="min-h-screen bg-slate-50 font-sans pb-24 selection:bg-red-200">
+
+    <!-- Top Decoration -->
+    <div class="h-2 w-full bg-gradient-to-r from-red-600 via-blue-600 to-red-600"></div>
+
+    <div class="max-w-md mx-auto pt-8 pb-4">
+        
+        <!-- ABA: INÍCIO -->
+        <div id="inicio" class="tab-content active flex-col items-center animate-fade-in px-4 text-center">
+            <div class="w-40 h-40 md:w-48 md:h-48 rounded-full border-4 border-red-600 shadow-xl overflow-hidden mb-4 bg-white relative flex items-center justify-center">
+                <img 
+                    src="https://lh3.googleusercontent.com/d/1giwvXmsM6h5UbsHD5ZQumOI016bYDLya" 
+                    alt="José Artur" 
+                    class="w-full h-full object-cover object-top"
+                    onerror="this.onerror=null; this.src='https://ui-avatars.com/api/?name=José+Artur&background=dc2626&color=fff&size=200';"
+                />
+            </div>
+            
+            <h1 class="text-3xl font-extrabold text-blue-900 mb-1">José Artur</h1>
+            <p class="text-sm font-medium text-slate-500 mb-6 flex items-center justify-center gap-1">
+                📍 Nossa Senhora da Glória, SE
+            </p>
+
+            <div class="bg-white rounded-2xl shadow-md p-6 border-l-4 border-blue-500 mb-6 w-full text-left relative overflow-hidden">
+                <div class="absolute top-0 right-0 p-4 opacity-10">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>
+                </div>
+                <p class="text-slate-700 leading-relaxed relative z-10 font-medium">
+                    “Olá! Eu sou <strong class="text-blue-700">José Artur</strong>. Sou um menino muito esperto, carinhoso e cheio de energia. Meus papais são Dani e Artur. Moramos em Nossa Senhora da Glória, Sergipe. Eu gosto muito do Homem-Aranha.”
+                </p>
+            </div>
+
+            <div class="bg-red-50 border-2 border-red-200 rounded-2xl p-5 shadow-sm w-full animate-pulse-slow">
+                <div class="flex items-center justify-center gap-2 text-red-700 font-bold mb-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>
+                    <span>ATENÇÃO</span>
+                </div>
+                <p class="text-red-800 font-medium text-sm">
+                    Se você encontrou José Artur ou precisa ajudar, entre em contato imediatamente com os responsáveis nas abas abaixo.
+                </p>
+            </div>
+        </div>
+
+        <!-- ABA: CONTATOS -->
+        <div id="contatos" class="tab-content flex-col gap-6 animate-fade-in px-4 w-full">
+            <h2 class="text-2xl font-bold text-blue-900 text-center mb-2">Contatos dos Pais</h2>
+            
+            <!-- Card Mãe Dani -->
+            <div class="bg-white rounded-2xl shadow-md overflow-hidden border border-slate-100">
+                <div class="bg-red-600 text-white p-3 font-bold flex items-center justify-center gap-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                    Mãe: Dani
+                </div>
+                <div class="p-4 flex flex-col gap-3">
+                    <a href="tel:79998507692" class="flex items-center justify-center gap-3 bg-blue-600 hover:bg-blue-700 text-white p-4 rounded-xl font-bold transition-colors">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        Ligar para Dani
+                    </a>
+                    <a href="https://wa.me/5579998507692" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-3 bg-green-500 hover:bg-green-600 text-white p-4 rounded-xl font-bold transition-colors">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+                        WhatsApp Dani
+                    </a>
+                    <a href="https://instagram.com/_danidanttas" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-3 bg-gradient-to-r from-purple-500 via-pink-500 to-orange-500 text-white p-4 rounded-xl font-bold transition-colors shadow-sm hover:opacity-90">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16.11 7.5v.01"/><path d="M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/></svg>
+                        Instagram @_danidanttas
+                    </a>
+                </div>
+            </div>
+
+            <!-- Card Pai Artur -->
+            <div class="bg-white rounded-2xl shadow-md overflow-hidden border border-slate-100 mb-6">
+                <div class="bg-blue-800 text-white p-3 font-bold flex items-center justify-center gap-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                    Pai: Artur
+                </div>
+                <div class="p-4 flex flex-col gap-3">
+                    <a href="tel:79999927101" class="flex items-center justify-center gap-3 bg-blue-600 hover:bg-blue-700 text-white p-4 rounded-xl font-bold transition-colors">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        Ligar para Artur
+                    </a>
+                    <a href="https://wa.me/5579999927101" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-3 bg-green-500 hover:bg-green-600 text-white p-4 rounded-xl font-bold transition-colors">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+                        WhatsApp Artur
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- ABA: EMERGÊNCIA -->
+        <div id="emergencia" class="tab-content flex-col animate-fade-in px-4 w-full">
+            <h2 class="text-2xl font-bold text-red-700 text-center mb-6 flex items-center justify-center gap-2">
+                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>
+                Emergência
+            </h2>
+            
+            <div class="grid grid-cols-1 gap-4 w-full mb-6">
+                <a href="tel:190" class="flex items-center justify-between bg-white border-2 border-slate-800 text-slate-800 p-5 rounded-2xl font-black text-xl hover:bg-slate-50 transition-colors shadow-sm">
+                    <span class="flex items-center gap-3">
+                        <svg class="text-blue-600" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>
+                        Polícia Militar
+                    </span>
+                    <span class="bg-slate-800 text-white px-3 py-1 rounded-lg text-lg">190</span>
+                </a>
+                
+                <a href="tel:192" class="flex items-center justify-between bg-white border-2 border-red-600 text-red-700 p-5 rounded-2xl font-black text-xl hover:bg-red-50 transition-colors shadow-sm">
+                    <span class="flex items-center gap-3">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>
+                        SAMU
+                    </span>
+                    <span class="bg-red-600 text-white px-3 py-1 rounded-lg text-lg">192</span>
+                </a>
+                
+                <a href="tel:193" class="flex items-center justify-between bg-white border-2 border-orange-500 text-orange-600 p-5 rounded-2xl font-black text-xl hover:bg-orange-50 transition-colors shadow-sm">
+                    <span class="flex items-center gap-3">🚒 Bombeiros</span>
+                    <span class="bg-orange-500 text-white px-3 py-1 rounded-lg text-lg">193</span>
+                </a>
+                
+                <a href="tel:197" class="flex items-center justify-between bg-white border-2 border-slate-600 text-slate-700 p-5 rounded-2xl font-black text-xl hover:bg-slate-50 transition-colors shadow-sm">
+                    <span class="flex items-center gap-3">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>
+                        Polícia Civil
+                    </span>
+                    <span class="bg-slate-600 text-white px-3 py-1 rounded-lg text-lg">197</span>
+                </a>
+                
+                <a href="tel:100" class="flex items-center justify-between bg-white border-2 border-blue-500 text-blue-600 p-5 rounded-2xl font-black text-xl hover:bg-blue-50 transition-colors shadow-sm">
+                    <span class="flex items-center gap-3">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+                        Direitos Humanos
+                    </span>
+                    <span class="bg-blue-500 text-white px-3 py-1 rounded-lg text-lg">100</span>
+                </a>
+            </div>
+        </div>
+
+        <!-- ABA: SOBRE -->
+        <div id="sobre" class="tab-content flex-col animate-fade-in px-4 w-full items-center">
+            <h2 class="text-2xl font-bold text-blue-900 text-center mb-6">Sobre José Artur</h2>
+            
+            <div class="bg-white rounded-3xl shadow-lg p-8 w-full border-t-8 border-red-600 relative overflow-hidden">
+                <div class="absolute -top-10 -right-10 w-32 h-32 bg-blue-100 rounded-full opacity-50"></div>
+                <div class="absolute -bottom-10 -left-10 w-24 h-24 bg-red-100 rounded-full opacity-50"></div>
+                
+                <p class="text-lg text-slate-700 leading-relaxed relative z-10 text-justify">
+                    “José Artur é uma criança muito esperta, alegre e amada por sua família. Seus pais, Dani e Artur, cuidam dele com muito carinho. Ele mora em Nossa Senhora da Glória, em Sergipe, e adora o Homem-Aranha.”
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Bottom Navigation -->
+    <nav class="fixed bottom-0 w-full bg-white border-t border-slate-200 shadow-[0_-4px_10px_-1px_rgba(0,0,0,0.05)] z-50">
+        <div class="max-w-md mx-auto flex justify-around items-center p-2 pb-safe">
+            <button id="btn-inicio" onclick="mudarAba('inicio')" class="nav-btn flex flex-col items-center justify-center p-2 rounded-xl transition-all w-1/4 text-red-600 scale-110">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                <span class="text-[10px] font-bold mt-1">Início</span>
+            </button>
+            
+            <button id="btn-contatos" onclick="mudarAba('contatos')" class="nav-btn flex flex-col items-center justify-center p-2 rounded-xl transition-all w-1/4 text-slate-400 hover:bg-slate-50">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                <span class="text-[10px] font-bold mt-1">Contatos</span>
+            </button>
+            
+            <button id="btn-emergencia" onclick="mudarAba('emergencia')" class="nav-btn flex flex-col items-center justify-center p-2 rounded-xl transition-all w-1/4 text-slate-400 hover:bg-slate-50">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>
+                <span class="text-[10px] font-bold mt-1">Emergência</span>
+            </button>
+            
+            <button id="btn-sobre" onclick="mudarAba('sobre')" class="nav-btn flex flex-col items-center justify-center p-2 rounded-xl transition-all w-1/4 text-slate-400 hover:bg-slate-50">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+                <span class="text-[10px] font-bold mt-1">Sobre</span>
+            </button>
+        </div>
+    </nav>
+
+    <script>
+        function mudarAba(abaId) {
+            // Ocultar todas as abas
+            document.querySelectorAll('.tab-content').forEach(el => {
+                el.classList.remove('active');
+            });
+            
+            // Mostrar a aba selecionada
+            document.getElementById(abaId).classList.add('active');
+
+            // Resetar estilos de todos os botões de navegação
+            document.querySelectorAll('.nav-btn').forEach(btn => {
+                btn.classList.remove('text-red-600', 'text-blue-600', 'scale-110');
+                btn.classList.add('text-slate-400', 'hover:bg-slate-50');
+                btn.querySelector('svg').setAttribute('stroke-width', '2');
+            });
+
+            // Aplicar estilo ao botão ativo
+            const btnAtivo = document.getElementById('btn-' + abaId);
+            btnAtivo.classList.remove('text-slate-400', 'hover:bg-slate-50');
+            
+            if (abaId === 'inicio' || abaId === 'emergencia') {
+                btnAtivo.classList.add('text-red-600', 'scale-110');
+            } else {
+                btnAtivo.classList.add('text-blue-600', 'scale-110');
+            }
+            btnAtivo.querySelector('svg').setAttribute('stroke-width', '2.5');
+        }
+    </script>
+</body>
+</html>
